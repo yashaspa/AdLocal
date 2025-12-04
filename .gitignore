@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+env1/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Data files (generated - excluded from repo)
+data/media/*.mp4
+data/media/*.mp3
+data/media/*.wav
+data/transcripts/*.json
+data/metadata/*.json
+data/embeddings/*
+!data/embeddings/README.md
+data/db/*
+!data/db/README.md
+data/*.pkl
+data/bm25_index.pkl
+data/brand_descriptions_cache.json
+temp/
+*.wav
+*.mp3
+
+
+# Models (downloaded at runtime)
+models/
+*.pt
+*.bin
+*.onnx
+*.safetensors
+
+# Local binaries (e.g., ffmpeg)
+bin/
+
+# Backup directories
+_backup_v1/
+
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Config (keep template)
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/

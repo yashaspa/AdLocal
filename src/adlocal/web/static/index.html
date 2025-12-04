@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdLocal</title>
+    <link rel="stylesheet" href="/static/style.css?v=2">
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo">Ad<span>Local</span></div>
+
+        <div class="main-content">
+            <div id="video-container" class="hidden">
+                <video id="ad-player" controls>
+                    <source src="" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+
+            <div id="mic-container" class="mic-wrapper">
+                <!-- Inline SVG for perfect transparency and color control -->
+                <svg id="mic-btn" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M12 14C13.66 14 15 12.66 15 11V5C15 3.34 13.66 2 12 2C10.34 2 9 3.34 9 5V11C9 12.66 10.34 14 12 14Z"
+                        fill="#e2b714" />
+                    <path
+                        d="M19 10V11C19 14.87 15.87 18 12 18C8.13 18 5 14.87 5 11V10H3V11C3 15.53 6.39 19.26 10.75 19.91V23H13.25V19.91C17.61 19.26 21 15.53 21 11V10H19Z"
+                        fill="#e2b714" />
+                </svg>
+                <div class="pulse-ring"></div>
+            </div>
+        </div>
+
+        <div id="status">click to start listening</div>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+
+</html>

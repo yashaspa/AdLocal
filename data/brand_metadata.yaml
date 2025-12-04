@@ -1,0 +1,19 @@
+# Brand Metadata
+# Add brands that need extra context for better matching
+# Format: "BrandName": "description keywords"
+
+# Food Delivery
+DoorDash: "food delivery restaurant takeout meal ordering"
+UberEats: "food delivery restaurant takeout meal ordering"
+
+TacoBell: "fast food mexican tacos burritos quesadilla nachos restaurant"
+
+# Pet Products
+Fetch: "pet food delivery dog cat animal supplies treats rewards"
+
+# Real Estate
+Homes.com: "real estate housing property home buying selling mortgage"
+
+
+# Technology
+ChatGPT: "artificial intelligence AI technology assistant productivity innovation"
