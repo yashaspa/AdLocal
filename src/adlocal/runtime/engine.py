@@ -7,7 +7,7 @@ from ..core.logger import LoggerMixin
 from ..core.config import Config
 from ..runtime.capture import AudioCapture
 from ..pipeline.embed import VectorStore
-from ..pipeline.transcribe import AdTranscriber
+from ..pipeline.distil_transcribe import DistilWhisperTranscriber
 
 class RuntimeEngine(LoggerMixin):
     def __init__(self, on_ad_trigger: Optional[Callable[[str], None]] = None):
@@ -23,7 +23,10 @@ class RuntimeEngine(LoggerMixin):
         # Components
         self.capture = AudioCapture()
         self.store = VectorStore()
-        self.transcriber = AdTranscriber()
+        
+        # Use distil-whisper transcriber (distil-large-v3)
+        self.transcriber = DistilWhisperTranscriber()
+        self.logger.info("Using DistilWhisperTranscriber (distil-large-v3)")
         
         # Settings
         self.confidence_threshold = self.config.get("runtime.confidence_threshold", 0.7)

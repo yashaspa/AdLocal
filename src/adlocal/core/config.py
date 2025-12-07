@@ -37,10 +37,9 @@ class Config:
                 "logs_dir": "logs"
             },
             "models": {
-                "whisper": {
-                    "model_size": "base",
-                    "device": device,  # Auto-detected
-                    "language": "en"
+                "distil_whisper": {
+                    "model_id": "distil-whisper/distil-large-v3",
+                    "device": "auto"  # auto, cpu, cuda, or mps
                 },
                 "embedding": {
                     "model_name": "all-MiniLM-L6-v2",

@@ -11,7 +11,7 @@ def test_config_loads_defaults():
     """Test that Config loads default values"""
     config = Config()
     assert config.get("preprocessing.sample_rate") == 16000
-    assert config.get("models.whisper.model_size") == "base"
+    assert config.get("models.distil_whisper.model_id") == "distil-whisper/distil-large-v3"
 
 
 def test_config_get_with_dot_notation():
@@ -49,5 +49,5 @@ def test_config_all_property():
 def test_config_device_is_valid():
     """Test that device detection sets a valid device"""
     config = Config()
-    device = config.get("models.whisper.device")
-    assert device in ["cpu", "cuda", "mps"]  # Valid devices
+    device = config.get("models.distil_whisper.device")
+    assert device in ["auto", "cpu", "cuda", "mps"]  # Valid devices

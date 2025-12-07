@@ -2,7 +2,7 @@ import sys
 from pathlib import Path
 from ..core.logger import setup_logger
 from ..pipeline.extract_audio import AudioExtractor
-from ..pipeline.transcribe import AdTranscriber
+from ..pipeline.distil_transcribe import DistilWhisperTranscriber
 from ..pipeline.embed import VectorStore
 
 def main():
@@ -14,9 +14,10 @@ def main():
     extractor = AudioExtractor()
     extractor.process_all()
 
-    # 2. Transcribe
+    # 2. Transcribe with distil-whisper (distil-large-v3)
     logger.info("--- Phase 2: Transcription ---")
-    transcriber = AdTranscriber()
+    transcriber = DistilWhisperTranscriber()
+    logger.info("Using DistilWhisperTranscriber (distil-large-v3)")
     transcriber.process_all()
 
     # 3. Embed
